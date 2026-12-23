@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "voltz",
+  "kind": "instrument",
+  "style": "experimental",
+  "family": "Synth",
+  "tags": [
+    "west-coast",
+    "wavefolder",
+    "low-pass-gate",
+    "semi-modular",
+    "fm",
+    "patch-bay",
+    "spring",
+    "circuit-bent"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

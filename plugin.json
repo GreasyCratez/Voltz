@@ -1,0 +1,18 @@
+{
+  "name": "Voltz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Volz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/voltz-arm32.so",
+  "file64": "VST/voltz-arm64.so",
+  "description": "West Coast modular-style polyphonic synthesizer: a complex oscillator with an anti-aliased five-stage parallel wavefolder, an audio/LFO modulation oscillator with through-zero FM, AM and timbre FM, two vactrol low-pass gates, an 8x8 illuminated banana-pin patch matrix with four live attenuverters, four slewed patch cables, a five-step voltage sequencer, pulser, envelope, random voltages, a two-pendulum gravity modulator, arpeggiator, spring reverb, stereo delay, a one-tap patch inventor and a circuit-bent BENT board. Six voices, 36 programs.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
